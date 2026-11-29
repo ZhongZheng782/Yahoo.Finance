@@ -19207,3 +19207,12 @@ Call log:
 ║                                                            ║
 ║ <3 Playwright Team                                         ║
 ╚════════════════════════════════════════════════════════════╝",2026-11-28T08:17:42Z
+46239688209,1,b67bdd50cab6ace0ef5f,GLOBAL,Wayback CDP 連線,,http://10.222.0.10:9222,1,cdp_connect_failed,,,"Error: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝",2026-11-29T07:50:30Z
