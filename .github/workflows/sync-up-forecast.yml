@@ -39,7 +39,7 @@ jobs:
         id: sync_biztrends
         continue-on-error: true  # retried below on failure (e.g. biztrends.TW ref-lock race)
         if: env.SYNC_PAT_MONEY != ''
-        uses: BetaHuhn/repo-file-sync-action@v1
+        uses: wenchiehlee/repo-file-sync-action@v1
         with:
           GH_PAT: ${{ env.SYNC_PAT_MONEY }}
           CONFIG_PATH: .github/sync-to-biztrends.yml
@@ -53,7 +53,7 @@ jobs:
 
       - name: Sync to biztrends.TW (retry)
         if: steps.sync_biztrends.outcome == 'failure'
-        uses: BetaHuhn/repo-file-sync-action@v1
+        uses: wenchiehlee/repo-file-sync-action@v1
         with:
           GH_PAT: ${{ env.SYNC_PAT_MONEY }}
           CONFIG_PATH: .github/sync-to-biztrends.yml
