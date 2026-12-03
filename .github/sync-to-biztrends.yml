@@ -11,8 +11,6 @@ group:
         dest:   data/Yahoo.Finance/raw_yahoo_finance_daily_price.csv
       - source: data/reports/raw_wayback_yahoo_finance_consensus.csv
         dest:   data/Yahoo.Finance/raw_wayback_yahoo_finance_consensus.csv
-      - source: data/reports/wayback_yahoo_finance_consensus.csv
-        dest:   data/Yahoo.Finance/wayback_yahoo_finance_consensus.csv
       - source: data/reports/raw_wayback_fetch_attempts.csv
         dest:   data/Yahoo.Finance/raw_wayback_fetch_attempts.csv
       - source: data/reports/raw_wayback_cdx_queries.csv
