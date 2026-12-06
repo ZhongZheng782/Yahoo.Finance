@@ -152,21 +152,29 @@ def connect_wayback_cdp(cdp_url: str) -> None:
 
     WAYBACK_PLAYWRIGHT = sync_playwright().start()
     browser = None
-    # 10.222.0.10 = CHROMIUM on Docker network cdp-net (reachable from runner containers);
-    # 100.110.72.104 = Tailscale (for machines outside the NAS).
+    # CDP has no authentication of its own. Chromium's own debugger port is only
+    # reachable from the NAS's internal cdp-clients Docker network, which this
+    # runner (a general, non-cdp-clients self-hosted runner) is not on. Instead
+    # connect through CHROMIUM-CDP-PROXY's 9225 listener (published to the NAS
+    # host by wenchiehlee.quickconnect.to-Container.Manager's compose/chromium),
+    # which requires a bearer token -- CDP_ACCESS_TOKEN below -- before it will
+    # forward anything. host.docker.internal / 172.17.0.1 / 127.0.0.1 are how a
+    # container typically reaches a port its own host published.
+    token = os.environ.get("CDP_ACCESS_TOKEN", "")
+    headers = {"Authorization": f"Bearer {token}"} if token else None
+    if not token:
+        print("::warning::CDP_ACCESS_TOKEN is not set; the gated CDP gateway (9225) will reject every connection attempt.")
     candidates = [
         cdp_url,
         os.environ.get("CHROMIUM_CDP_URL"),
-        "http://10.222.0.10:9222",
-        "http://100.110.72.104:9222",
-        "http://host.docker.internal:9222",
-        "http://172.17.0.1:9222",
-        "http://127.0.0.1:9222",
+        "http://host.docker.internal:9225",
+        "http://172.17.0.1:9225",
+        "http://127.0.0.1:9225",
     ]
     for c in dict.fromkeys(x for x in candidates if x):
         try:
             print(f"Attempting CDP connection to {c} ...")
-            browser = WAYBACK_PLAYWRIGHT.chromium.connect_over_cdp(c, timeout=5000)
+            browser = WAYBACK_PLAYWRIGHT.chromium.connect_over_cdp(c, timeout=5000, headers=headers)
             print(f"Connected to CDP at {c}")
             break
         except Exception:
