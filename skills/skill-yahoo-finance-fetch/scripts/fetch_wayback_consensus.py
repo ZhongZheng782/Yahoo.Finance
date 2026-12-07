@@ -145,6 +145,37 @@ class WaybackRequestError(Exception):
         self.headers = headers or {}
 
 
+def _connect_cdp_sync(playwright, endpoint: str, token: str | None, timeout: int):
+    """Connect to a CDP endpoint, bearer-authenticating the discovery request too.
+
+    connect_over_cdp()'s own internal GET to {endpoint}/json/version does not carry
+    the custom `headers` we pass it -- only the later WebSocket upgrade does -- so a
+    token-gated proxy (our NAS :9225 gateway) 401s before a WS URL is ever retrieved
+    and connect_over_cdp() raises, even with the right token and a reachable network
+    path (confirmed: curl from this exact runner got 401, not refused/timed-out, on
+    every candidate). Do the discovery GET ourselves with the bearer token instead,
+    the way invoices/invoice_cli.py already proves works against this exact gateway.
+    """
+    if not token:
+        return playwright.chromium.connect_over_cdp(endpoint, timeout=timeout)
+
+    import urllib.request
+
+    headers = {"Authorization": f"Bearer {token}"}
+    request = urllib.request.Request(f"{endpoint}/json/version", headers=headers)
+    with urllib.request.urlopen(request, timeout=max(5, timeout / 1000)) as response:
+        version = json.loads(response.read().decode("utf-8"))
+    websocket_url = version.get("webSocketDebuggerUrl")
+    if not websocket_url:
+        raise RuntimeError("CDP endpoint did not return a webSocketDebuggerUrl")
+    ws = urllib.parse.urlparse(websocket_url)
+    endpoint_parsed = urllib.parse.urlparse(endpoint)
+    # webSocketDebuggerUrl usually carries the container's internal address; use the
+    # host:port we actually dialed instead.
+    websocket_url = ws._replace(netloc=endpoint_parsed.netloc).geturl()
+    return playwright.chromium.connect_over_cdp(websocket_url, headers=headers, timeout=timeout)
+
+
 def connect_wayback_cdp(cdp_url: str) -> None:
     """Attach Playwright to the Chromium instance already exposed by the runner."""
     global WAYBACK_CDP_PAGE, WAYBACK_PLAYWRIGHT, WAYBACK_CDP_SESSION
@@ -161,7 +192,6 @@ def connect_wayback_cdp(cdp_url: str) -> None:
     # forward anything. host.docker.internal / 172.17.0.1 / 127.0.0.1 are how a
     # container typically reaches a port its own host published.
     token = os.environ.get("CDP_ACCESS_TOKEN", "")
-    headers = {"Authorization": f"Bearer {token}"} if token else None
     if not token:
         print("::warning::CDP_ACCESS_TOKEN is not set; the gated CDP gateway (9225) will reject every connection attempt.")
     candidates = [
@@ -174,11 +204,11 @@ def connect_wayback_cdp(cdp_url: str) -> None:
     for c in dict.fromkeys(x for x in candidates if x):
         try:
             print(f"Attempting CDP connection to {c} ...")
-            browser = WAYBACK_PLAYWRIGHT.chromium.connect_over_cdp(c, timeout=5000, headers=headers)
+            browser = _connect_cdp_sync(WAYBACK_PLAYWRIGHT, c, token, timeout=5000)
             print(f"Connected to CDP at {c}")
             break
-        except Exception:
-            pass
+        except Exception as exc:
+            print(f"::warning::CDP attempt to {c} failed: {exc}")
     if browser is None:
         print("CDP endpoints unreachable, launching local headless chromium...")
         browser = WAYBACK_PLAYWRIGHT.chromium.launch(headless=True)
