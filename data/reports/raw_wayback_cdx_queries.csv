@@ -19279,3 +19279,7 @@ Call log:
 ║                                                            ║
 ║ <3 Playwright Team                                         ║
 ╚════════════════════════════════════════════════════════════╝",2026-12-06T08:00:57Z
+47750299923,1,ba120ed46631ad239d70,GLOBAL,Wayback 連線探測,,https://web.archive.org/cdx/search/cdx?url=example.com&output=json&limit=1,1,probe_success,200,,,2026-12-07T04:36:09Z
+47750299923,1,e21725ab4c26f3a97062,2330,台積電,2330.TW,https://finance.yahoo.com/quote/2330.TW/analysis,1,success,200,10,,2026-12-07T04:36:12Z
+47750299923,1,eb51f899f2ca823ba1a0,2330,台積電,2330.TW,https://hk.finance.yahoo.com/quote/2330.TW/analysis,1,success,200,5,,2026-12-07T04:36:17Z
+47750299923,1,083e8fd85a71724e19ee,2330,台積電,2330.TW,https://sg.finance.yahoo.com/quote/2330.TW/analysis,1,empty,200,0,,2026-12-07T04:36:19Z
