@@ -40,7 +40,11 @@ jobs:
       # CHROMIUM-CDP-PROXY's token-gated 9225 listener, published to the NAS host
       # (wenchiehlee.quickconnect.to-Container.Manager's compose/chromium). CDP has
       # no auth of its own; CDP_ACCESS_TOKEN below is what the gateway checks.
-      WAYBACK_CDP_URL: "http://127.0.0.1:9225"
+      # This job's self-hosted runner container sits on its own isolated compose
+      # bridge network, so 127.0.0.1/host.docker.internal never reach the NAS
+      # host's published port from inside it. Use the NAS's real LAN IP instead
+      # (the same address invoices/invoice_cli.py already proves works here).
+      WAYBACK_CDP_URL: "http://192.168.31.101:9225"
       CDP_ACCESS_TOKEN: ${{ secrets.CDP_ACCESS_TOKEN }}
       WAYBACK_SYMBOLS: ${{ github.event.inputs.specific_symbols || '' }}
       WAYBACK_MAX_RUNTIME: ${{ github.event.inputs.max_runtime_minutes || '300' }}
