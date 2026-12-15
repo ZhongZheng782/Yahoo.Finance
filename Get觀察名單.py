@@ -43,7 +43,7 @@ def main():
     print("=" * 60)
 
     success_obs = download_file(
-        f"{BASE_URL}/%E8%A7%80%E5%AF%9F%E5%90%8D%E5%96%AE.csv",
+        f"{BASE_URL}/%E8%A7%80%E5%AF%9F%E6%B8%85%E5%96%AE.csv",
         "StockID_TWSE_TPEX.csv",
         "觀察名單",
         add_taiex=True,
