@@ -23436,3 +23436,12 @@ Call log:
 49991156371,1,9a52052927b50c1022c8,8050,廣積,8050.TW,https://finance.yahoo.com/quote/8050.TW/analysis,1,empty,200,0,,2026-12-17T06:44:48Z
 49991156371,1,ac1cf79d3092cd979caf,8050,廣積,8050.TW,https://hk.finance.yahoo.com/quote/8050.TW/analysis,1,empty,200,0,,2026-12-17T06:44:50Z
 49991156371,1,00a823a971d443dcf1f4,8050,廣積,8050.TW,https://sg.finance.yahoo.com/quote/8050.TW/analysis,1,empty,200,0,,2026-12-17T06:44:51Z
+50234473921,1,50e9d026ac059f3a1cd5,GLOBAL,Wayback CDP 連線,,http://192.168.31.101:9225,1,cdp_connect_failed,,,"Error: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝",2026-12-18T12:50:54Z
