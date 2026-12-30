@@ -15,6 +15,16 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 # Load environment variables from .env file
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.extend(str(p / "Secret-Deck" / "scripts")
+                 for p in [*_Path(__file__).resolve().parents, _Path("/app/projects")])
+try:
+    from secret_loader import load_from_secret
+except ImportError:
+    pass
+else:
+    load_from_secret(REPO_ROOT / ".env")
 load_dotenv(REPO_ROOT / ".env")
 
 from process_group.report_generator import ReportGenerator

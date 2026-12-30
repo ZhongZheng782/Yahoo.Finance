@@ -36,6 +36,16 @@ def _find_repo_root(start: Path) -> Path:
 REPO_ROOT = _find_repo_root(SCRIPT_DIR)
 
 # Load environment variables from .env file
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.extend(str(p / "Secret-Deck" / "scripts")
+                 for p in [*_Path(__file__).resolve().parents, _Path("/app/projects")])
+try:
+    from secret_loader import load_from_secret
+except ImportError:
+    pass
+else:
+    load_from_secret(REPO_ROOT / ".env")
 load_dotenv(REPO_ROOT / ".env")
 
 from yahoo_client import YahooFinanceClient
