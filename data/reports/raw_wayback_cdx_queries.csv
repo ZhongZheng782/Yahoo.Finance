@@ -28042,3 +28042,432 @@ Call log:
 52698956477,1,1331da3855497bad849c,8050,廣積,8050.TW,https://finance.yahoo.com/quote/8050.TW/analysis,1,empty,200,0,,2026-12-30T07:13:00Z
 52698956477,1,3a6ff545d779191437bc,8050,廣積,8050.TW,https://hk.finance.yahoo.com/quote/8050.TW/analysis,1,empty,200,0,,2026-12-30T07:13:03Z
 52698956477,1,a5c917bca707dc7db676,8050,廣積,8050.TW,https://sg.finance.yahoo.com/quote/8050.TW/analysis,1,empty,200,0,,2026-12-30T07:13:05Z
+52920270477,1,c812f4b330d384a3c557,GLOBAL,Wayback 連線探測,,https://web.archive.org/cdx/search/cdx?url=example.com&output=json&limit=1,1,probe_success,200,,,2026-12-31T07:03:20Z
+52920270477,1,bd00752b5b2e5f9375b4,2330,台積電,2330.TW,https://finance.yahoo.com/quote/2330.TW/analysis,1,success,200,10,,2026-12-31T07:03:21Z
+52920270477,1,419fc089464a6f240567,2330,台積電,2330.TW,https://hk.finance.yahoo.com/quote/2330.TW/analysis,1,success,200,5,,2026-12-31T07:03:23Z
+52920270477,1,8eb13fcdaf3d2b33ebab,2330,台積電,2330.TW,https://sg.finance.yahoo.com/quote/2330.TW/analysis,1,empty,200,0,,2026-12-31T07:03:25Z
+52920270477,1,0fd4380f7ce36a25a518,8299,群聯,8299.TW,https://finance.yahoo.com/quote/8299.TW/analysis,1,empty,200,0,,2026-12-31T07:03:27Z
+52920270477,1,bc12f6f57b0c5486b287,8299,群聯,8299.TW,https://hk.finance.yahoo.com/quote/8299.TW/analysis,1,empty,200,0,,2026-12-31T07:03:28Z
+52920270477,1,dd7b0b193d33853709a7,8299,群聯,8299.TW,https://sg.finance.yahoo.com/quote/8299.TW/analysis,1,empty,200,0,,2026-12-31T07:03:30Z
+52920270477,1,577e91f41201b07c3c75,8272,全景軟體,8272.TW,https://finance.yahoo.com/quote/8272.TW/analysis,1,empty,200,0,,2026-12-31T07:03:31Z
+52920270477,1,6b14d9850099d69e7dc8,8272,全景軟體,8272.TW,https://hk.finance.yahoo.com/quote/8272.TW/analysis,1,empty,200,0,,2026-12-31T07:03:33Z
+52920270477,1,74a7a2c87c8d60747608,8272,全景軟體,8272.TW,https://sg.finance.yahoo.com/quote/8272.TW/analysis,1,empty,200,0,,2026-12-31T07:03:35Z
+52920270477,1,74a237c949abebd091b9,7722,LINEPAY,7722.TW,https://finance.yahoo.com/quote/7722.TW/analysis,1,empty,200,0,,2026-12-31T07:03:36Z
+52920270477,1,c9a11656401a07b09a92,7722,LINEPAY,7722.TW,https://hk.finance.yahoo.com/quote/7722.TW/analysis,1,empty,200,0,,2026-12-31T07:03:38Z
+52920270477,1,e6034fd2921f1932d99c,7722,LINEPAY,7722.TW,https://sg.finance.yahoo.com/quote/7722.TW/analysis,1,empty,200,0,,2026-12-31T07:03:39Z
+52920270477,1,c4d767110803eff02a03,2382,廣達,2382.TW,https://finance.yahoo.com/quote/2382.TW/analysis,1,empty,200,0,,2026-12-31T07:03:41Z
+52920270477,1,bc4b1034137e366fd907,2382,廣達,2382.TW,https://hk.finance.yahoo.com/quote/2382.TW/analysis,1,success,200,1,,2026-12-31T07:03:43Z
+52920270477,1,d092007e702f9b493482,2382,廣達,2382.TW,https://sg.finance.yahoo.com/quote/2382.TW/analysis,1,empty,200,0,,2026-12-31T07:03:44Z
+52920270477,1,68714b514b26579d3e4d,2412,中華電,2412.TW,https://finance.yahoo.com/quote/2412.TW/analysis,1,success,200,1,,2026-12-31T07:03:46Z
+52920270477,1,1053637f485106b15186,2412,中華電,2412.TW,https://hk.finance.yahoo.com/quote/2412.TW/analysis,1,empty,200,0,,2026-12-31T07:03:48Z
+52920270477,1,c964b93ace809132f0e9,2412,中華電,2412.TW,https://sg.finance.yahoo.com/quote/2412.TW/analysis,1,empty,200,0,,2026-12-31T07:03:49Z
+52920270477,1,f2bd20f3e128a34401e3,3034,聯詠,3034.TW,https://finance.yahoo.com/quote/3034.TW/analysis,1,empty,200,0,,2026-12-31T07:03:51Z
+52920270477,1,17f40540c669a462651f,3034,聯詠,3034.TW,https://hk.finance.yahoo.com/quote/3034.TW/analysis,1,empty,200,0,,2026-12-31T07:03:52Z
+52920270477,1,21634ad75f6a84ec829b,3034,聯詠,3034.TW,https://sg.finance.yahoo.com/quote/3034.TW/analysis,1,empty,200,0,,2026-12-31T07:03:54Z
+52920270477,1,8ae345571e3b57163dc7,2379,瑞昱,2379.TW,https://finance.yahoo.com/quote/2379.TW/analysis,1,empty,200,0,,2026-12-31T07:03:55Z
+52920270477,1,116fa8ef8272e8cccdde,2379,瑞昱,2379.TW,https://hk.finance.yahoo.com/quote/2379.TW/analysis,1,empty,200,0,,2026-12-31T07:03:57Z
+52920270477,1,7d2faabf8a20ac10972b,2379,瑞昱,2379.TW,https://sg.finance.yahoo.com/quote/2379.TW/analysis,1,empty,200,0,,2026-12-31T07:03:59Z
+52920270477,1,78811f47cda915d27b83,2454,聯發科,2454.TW,https://finance.yahoo.com/quote/2454.TW/analysis,1,success,200,9,,2026-12-31T07:04:01Z
+52920270477,1,46dcd550c6eb3c5b3524,2454,聯發科,2454.TW,https://hk.finance.yahoo.com/quote/2454.TW/analysis,1,success,200,1,,2026-12-31T07:04:02Z
+52920270477,1,660dbbc4c9b015795df6,2454,聯發科,2454.TW,https://sg.finance.yahoo.com/quote/2454.TW/analysis,1,empty,200,0,,2026-12-31T07:04:07Z
+52920270477,1,2656e939b21b879969ff,2480,敦陽科,2480.TW,https://finance.yahoo.com/quote/2480.TW/analysis,1,empty,200,0,,2026-12-31T07:04:10Z
+52920270477,1,d69a4b44cc4e28aec11c,2480,敦陽科,2480.TW,https://hk.finance.yahoo.com/quote/2480.TW/analysis,1,empty,200,0,,2026-12-31T07:04:11Z
+52920270477,1,ac47567940b0c305f757,2480,敦陽科,2480.TW,https://sg.finance.yahoo.com/quote/2480.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsg.finance.yahoo.com%2Fquote%2F2480.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:04:26Z
+52920270477,1,ac47567940b0c305f757,2480,敦陽科,2480.TW,https://sg.finance.yahoo.com/quote/2480.TW/analysis,2,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsg.finance.yahoo.com%2Fquote%2F2480.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:04:26Z
+52920270477,1,ac47567940b0c305f757,2480,敦陽科,2480.TW,https://sg.finance.yahoo.com/quote/2480.TW/analysis,3,empty,200,0,,2026-12-31T07:04:26Z
+52920270477,1,c63eb41d081b30fbb818,2301,光寶科,2301.TW,https://finance.yahoo.com/quote/2301.TW/analysis,1,empty,200,0,,2026-12-31T07:04:28Z
+52920270477,1,7ee20026fce67d1461e7,2301,光寶科,2301.TW,https://hk.finance.yahoo.com/quote/2301.TW/analysis,1,empty,200,0,,2026-12-31T07:04:30Z
+52920270477,1,63167028a96ffff348de,2301,光寶科,2301.TW,https://sg.finance.yahoo.com/quote/2301.TW/analysis,1,empty,200,0,,2026-12-31T07:04:31Z
+52920270477,1,59b688e4acaeacc2b047,2303,聯電,2303.TW,https://finance.yahoo.com/quote/2303.TW/analysis,1,success,200,2,,2026-12-31T07:04:33Z
+52920270477,1,9552944853bf6fbc1ec8,2303,聯電,2303.TW,https://hk.finance.yahoo.com/quote/2303.TW/analysis,1,empty,200,0,,2026-12-31T07:04:34Z
+52920270477,1,e8bb1d64d19f2aada2ce,2303,聯電,2303.TW,https://sg.finance.yahoo.com/quote/2303.TW/analysis,1,empty,200,0,,2026-12-31T07:04:36Z
+52920270477,1,0c0f69db011822119dc7,2308,台達電,2308.TW,https://finance.yahoo.com/quote/2308.TW/analysis,1,success,200,1,,2026-12-31T07:04:38Z
+52920270477,1,5d3a5e06088fb90d359b,2308,台達電,2308.TW,https://hk.finance.yahoo.com/quote/2308.TW/analysis,1,success,200,3,,2026-12-31T07:04:42Z
+52920270477,1,885d9571b459f1cf974f,2308,台達電,2308.TW,https://sg.finance.yahoo.com/quote/2308.TW/analysis,1,empty,200,0,,2026-12-31T07:04:43Z
+52920270477,1,774e5fc02aebbb9dc918,2317,鴻海,2317.TW,https://finance.yahoo.com/quote/2317.TW/analysis,1,success,200,4,,2026-12-31T07:04:45Z
+52920270477,1,dadca82dd202492056c2,2317,鴻海,2317.TW,https://hk.finance.yahoo.com/quote/2317.TW/analysis,1,empty,200,0,,2026-12-31T07:04:48Z
+52920270477,1,a690bbf072ff7a5cec55,2317,鴻海,2317.TW,https://sg.finance.yahoo.com/quote/2317.TW/analysis,1,empty,200,0,,2026-12-31T07:04:49Z
+52920270477,1,c9b767020885d3f45e45,2324,仁寶,2324.TW,https://finance.yahoo.com/quote/2324.TW/analysis,1,empty,200,0,,2026-12-31T07:04:51Z
+52920270477,1,96257c1b722ce2b6b524,2324,仁寶,2324.TW,https://hk.finance.yahoo.com/quote/2324.TW/analysis,1,empty,200,0,,2026-12-31T07:04:56Z
+52920270477,1,c3b0a15ab81d23937904,2324,仁寶,2324.TW,https://sg.finance.yahoo.com/quote/2324.TW/analysis,1,empty,200,0,,2026-12-31T07:04:58Z
+52920270477,1,59602f72033ff3f09a0c,2354,鴻準,2354.TW,https://finance.yahoo.com/quote/2354.TW/analysis,1,success,200,2,,2026-12-31T07:05:00Z
+52920270477,1,32704dbd0e994960a7e0,2354,鴻準,2354.TW,https://hk.finance.yahoo.com/quote/2354.TW/analysis,1,success,200,1,,2026-12-31T07:05:01Z
+52920270477,1,922e11096fb6458e19be,2354,鴻準,2354.TW,https://sg.finance.yahoo.com/quote/2354.TW/analysis,1,empty,200,0,,2026-12-31T07:05:03Z
+52920270477,1,316c51bfc2144b42028a,2356,英業達,2356.TW,https://finance.yahoo.com/quote/2356.TW/analysis,1,success,200,1,,2026-12-31T07:05:06Z
+52920270477,1,6e82358062f7bc9caddd,2356,英業達,2356.TW,https://hk.finance.yahoo.com/quote/2356.TW/analysis,1,empty,200,0,,2026-12-31T07:05:10Z
+52920270477,1,c44f12f55fde6c49e8aa,2356,英業達,2356.TW,https://sg.finance.yahoo.com/quote/2356.TW/analysis,1,empty,200,0,,2026-12-31T07:05:11Z
+52920270477,1,fb0510815034381c5b14,2357,華碩,2357.TW,https://finance.yahoo.com/quote/2357.TW/analysis,1,success,200,1,,2026-12-31T07:05:15Z
+52920270477,1,b572ab6586c4586d6d82,2357,華碩,2357.TW,https://hk.finance.yahoo.com/quote/2357.TW/analysis,1,empty,200,0,,2026-12-31T07:05:16Z
+52920270477,1,a23d12f54fae6b2b6aa3,2357,華碩,2357.TW,https://sg.finance.yahoo.com/quote/2357.TW/analysis,1,success,200,1,,2026-12-31T07:05:19Z
+52920270477,1,a966d797510af5a3f634,2376,技嘉,2376.TW,https://finance.yahoo.com/quote/2376.TW/analysis,1,empty,200,0,,2026-12-31T07:05:20Z
+52920270477,1,efda1fa3848f7f1b56ee,2376,技嘉,2376.TW,https://hk.finance.yahoo.com/quote/2376.TW/analysis,1,empty,200,0,,2026-12-31T07:05:22Z
+52920270477,1,c916ddb18c6626d19364,2376,技嘉,2376.TW,https://sg.finance.yahoo.com/quote/2376.TW/analysis,1,empty,200,0,,2026-12-31T07:05:24Z
+52920270477,1,183387615f3433df4c60,2377,微星,2377.TW,https://finance.yahoo.com/quote/2377.TW/analysis,1,empty,200,0,,2026-12-31T07:05:26Z
+52920270477,1,c227edf3b69c742ecbd2,2377,微星,2377.TW,https://hk.finance.yahoo.com/quote/2377.TW/analysis,1,empty,200,0,,2026-12-31T07:05:28Z
+52920270477,1,e34131dc7108dcecebac,2377,微星,2377.TW,https://sg.finance.yahoo.com/quote/2377.TW/analysis,1,empty,200,0,,2026-12-31T07:05:30Z
+52920270477,1,18b38c170e905d418196,2458,義隆,2458.TW,https://finance.yahoo.com/quote/2458.TW/analysis,1,empty,200,0,,2026-12-31T07:05:31Z
+52920270477,1,c2e8ed6a134ffca3e3f5,2458,義隆,2458.TW,https://hk.finance.yahoo.com/quote/2458.TW/analysis,1,empty,200,0,,2026-12-31T07:05:34Z
+52920270477,1,4dc3a76727d4cd5b9077,2458,義隆,2458.TW,https://sg.finance.yahoo.com/quote/2458.TW/analysis,1,empty,200,0,,2026-12-31T07:05:36Z
+52920270477,1,25e410c24fa2d77dd300,3014,聯陽,3014.TW,https://finance.yahoo.com/quote/3014.TW/analysis,1,empty,200,0,,2026-12-31T07:05:37Z
+52920270477,1,ab4226c3c7071c104e3f,3014,聯陽,3014.TW,https://hk.finance.yahoo.com/quote/3014.TW/analysis,1,empty,200,0,,2026-12-31T07:05:40Z
+52920270477,1,7efeda8d653e8a4cd5d0,3014,聯陽,3014.TW,https://sg.finance.yahoo.com/quote/3014.TW/analysis,1,empty,200,0,,2026-12-31T07:05:41Z
+52920270477,1,e6e33b164ba2a68a1622,3022,威強電,3022.TW,https://finance.yahoo.com/quote/3022.TW/analysis,1,empty,200,0,,2026-12-31T07:05:44Z
+52920270477,1,7a98d435dda9a139b56b,3022,威強電,3022.TW,https://hk.finance.yahoo.com/quote/3022.TW/analysis,1,empty,200,0,,2026-12-31T07:05:46Z
+52920270477,1,3e23199f36446973863e,3022,威強電,3022.TW,https://sg.finance.yahoo.com/quote/3022.TW/analysis,1,empty,200,0,,2026-12-31T07:05:47Z
+52920270477,1,ea05660fec419915cee2,3035,智原,3035.TW,https://finance.yahoo.com/quote/3035.TW/analysis,1,empty,200,0,,2026-12-31T07:05:49Z
+52920270477,1,70ef1ec0ee903ceb3146,3035,智原,3035.TW,https://hk.finance.yahoo.com/quote/3035.TW/analysis,1,empty,200,0,,2026-12-31T07:05:51Z
+52920270477,1,efd2f5cf9cc3b26005fe,3035,智原,3035.TW,https://sg.finance.yahoo.com/quote/3035.TW/analysis,1,empty,200,0,,2026-12-31T07:05:53Z
+52920270477,1,120ceb55289779e57aae,3045,台灣大,3045.TW,https://finance.yahoo.com/quote/3045.TW/analysis,1,empty,200,0,,2026-12-31T07:05:55Z
+52920270477,1,4833063b36c65a205d16,3045,台灣大,3045.TW,https://hk.finance.yahoo.com/quote/3045.TW/analysis,1,empty,200,0,,2026-12-31T07:05:57Z
+52920270477,1,1f53fd5a54aa9f796ec2,3045,台灣大,3045.TW,https://sg.finance.yahoo.com/quote/3045.TW/analysis,1,empty,200,0,,2026-12-31T07:05:59Z
+52920270477,1,45d377a79288cacb7977,3231,緯創,3231.TW,https://finance.yahoo.com/quote/3231.TW/analysis,1,success,200,1,,2026-12-31T07:06:00Z
+52920270477,1,74e2af3fbb591cf8761b,3231,緯創,3231.TW,https://hk.finance.yahoo.com/quote/3231.TW/analysis,1,empty,200,0,,2026-12-31T07:06:02Z
+52920270477,1,44624b26d124db1f8785,3231,緯創,3231.TW,https://sg.finance.yahoo.com/quote/3231.TW/analysis,1,empty,200,0,,2026-12-31T07:06:04Z
+52920270477,1,9c28b23cbcb0bfd0ec2c,4938,和碩,4938.TW,https://finance.yahoo.com/quote/4938.TW/analysis,1,success,200,1,,2026-12-31T07:06:07Z
+52920270477,1,8dda0c90681300ef32fc,4938,和碩,4938.TW,https://hk.finance.yahoo.com/quote/4938.TW/analysis,1,empty,200,0,,2026-12-31T07:06:08Z
+52920270477,1,ddd55c32e6014775b1a0,4938,和碩,4938.TW,https://sg.finance.yahoo.com/quote/4938.TW/analysis,1,success,200,3,,2026-12-31T07:06:10Z
+52920270477,1,167322999ad66c705634,6214,精誠,6214.TW,https://finance.yahoo.com/quote/6214.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F6214.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:06:17Z
+52920270477,1,167322999ad66c705634,6214,精誠,6214.TW,https://finance.yahoo.com/quote/6214.TW/analysis,2,empty,200,0,,2026-12-31T07:06:17Z
+52920270477,1,3bee283f8577891773c8,6214,精誠,6214.TW,https://hk.finance.yahoo.com/quote/6214.TW/analysis,1,empty,200,0,,2026-12-31T07:06:20Z
+52920270477,1,5b56c4e9569c307e889b,6214,精誠,6214.TW,https://sg.finance.yahoo.com/quote/6214.TW/analysis,1,empty,200,0,,2026-12-31T07:06:24Z
+52920270477,1,424bf4a9b3d806cba7cb,6231,系微,6231.TW,https://finance.yahoo.com/quote/6231.TW/analysis,1,empty,200,0,,2026-12-31T07:06:25Z
+52920270477,1,2256dec99ef48aff1124,6231,系微,6231.TW,https://hk.finance.yahoo.com/quote/6231.TW/analysis,1,empty,200,0,,2026-12-31T07:06:30Z
+52920270477,1,7ccba8b34ce047acb565,6231,系微,6231.TW,https://sg.finance.yahoo.com/quote/6231.TW/analysis,1,empty,200,0,,2026-12-31T07:06:33Z
+52920270477,1,ffccb68ac6401dd3445d,6285,啟碁,6285.TW,https://finance.yahoo.com/quote/6285.TW/analysis,1,empty,200,0,,2026-12-31T07:06:35Z
+52920270477,1,03ad5944e9f8c14404ab,6285,啟碁,6285.TW,https://hk.finance.yahoo.com/quote/6285.TW/analysis,1,empty,200,0,,2026-12-31T07:06:38Z
+52920270477,1,14073cedd3ef458649be,6285,啟碁,6285.TW,https://sg.finance.yahoo.com/quote/6285.TW/analysis,1,empty,200,0,,2026-12-31T07:06:42Z
+52920270477,1,75a8d7a74ce587e0e0e0,6669,緯穎,6669.TW,https://finance.yahoo.com/quote/6669.TW/analysis,1,empty,200,0,,2026-12-31T07:06:45Z
+52920270477,1,29e356201ffdf8fa65ab,6669,緯穎,6669.TW,https://hk.finance.yahoo.com/quote/6669.TW/analysis,1,empty,200,0,,2026-12-31T07:06:47Z
+52920270477,1,d58ec3cfe6c8a6aee91d,6669,緯穎,6669.TW,https://sg.finance.yahoo.com/quote/6669.TW/analysis,1,empty,200,0,,2026-12-31T07:06:49Z
+52920270477,1,f2267dd6c322a4adf4c9,7728,光焱科技,7728.TW,https://finance.yahoo.com/quote/7728.TW/analysis,1,empty,200,0,,2026-12-31T07:06:52Z
+52920270477,1,7f5600bd4269a58ae744,7728,光焱科技,7728.TW,https://hk.finance.yahoo.com/quote/7728.TW/analysis,1,empty,200,0,,2026-12-31T07:06:53Z
+52920270477,1,ee6ffd7212d9b1ff0db6,7728,光焱科技,7728.TW,https://sg.finance.yahoo.com/quote/7728.TW/analysis,1,empty,200,0,,2026-12-31T07:06:56Z
+52920270477,1,37c9901cb6e53f50c098,7734,印能科技,7734.TW,https://finance.yahoo.com/quote/7734.TW/analysis,1,empty,200,0,,2026-12-31T07:06:57Z
+52920270477,1,86576f474a8553b11aeb,7734,印能科技,7734.TW,https://hk.finance.yahoo.com/quote/7734.TW/analysis,1,empty,200,0,,2026-12-31T07:06:59Z
+52920270477,1,52c51409fd5efb101a7b,7734,印能科技,7734.TW,https://sg.finance.yahoo.com/quote/7734.TW/analysis,1,empty,200,0,,2026-12-31T07:07:04Z
+52920270477,1,bb003233ab92d0247b1f,7765,中華資安,7765.TW,https://finance.yahoo.com/quote/7765.TW/analysis,1,empty,200,0,,2026-12-31T07:07:06Z
+52920270477,1,43ce633c712bd41827e3,7765,中華資安,7765.TW,https://hk.finance.yahoo.com/quote/7765.TW/analysis,1,empty,200,0,,2026-12-31T07:07:08Z
+52920270477,1,8c7c17ee09d48d775182,7765,中華資安,7765.TW,https://sg.finance.yahoo.com/quote/7765.TW/analysis,1,empty,200,0,,2026-12-31T07:07:11Z
+52920270477,1,a615a6aa21b93002399f,2395,研華,2395.TW,https://finance.yahoo.com/quote/2395.TW/analysis,1,success,200,1,,2026-12-31T07:07:13Z
+52920270477,1,2a829b36c8c25f4dae61,2395,研華,2395.TW,https://hk.finance.yahoo.com/quote/2395.TW/analysis,1,empty,200,0,,2026-12-31T07:07:16Z
+52920270477,1,9d3c504069d577a37aa8,2395,研華,2395.TW,https://sg.finance.yahoo.com/quote/2395.TW/analysis,1,empty,200,0,,2026-12-31T07:07:18Z
+52920270477,1,b9f93d5504f7aae98c6a,5347,世界,5347.TW,https://finance.yahoo.com/quote/5347.TW/analysis,1,empty,200,0,,2026-12-31T07:07:20Z
+52920270477,1,a95ca8f63fc929a00c55,5347,世界,5347.TW,https://hk.finance.yahoo.com/quote/5347.TW/analysis,1,empty,200,0,,2026-12-31T07:07:22Z
+52920270477,1,c4a5adec57a007e84001,5347,世界,5347.TW,https://sg.finance.yahoo.com/quote/5347.TW/analysis,1,empty,200,0,,2026-12-31T07:07:24Z
+52920270477,1,0d6a9333982217ae20e4,6770,力積電,6770.TW,https://finance.yahoo.com/quote/6770.TW/analysis,1,empty,200,0,,2026-12-31T07:07:25Z
+52920270477,1,8a52fc4dfbaaa4542ff3,6770,力積電,6770.TW,https://hk.finance.yahoo.com/quote/6770.TW/analysis,1,empty,200,0,,2026-12-31T07:07:27Z
+52920270477,1,7dadbb68d374d41af87a,6770,力積電,6770.TW,https://sg.finance.yahoo.com/quote/6770.TW/analysis,1,empty,200,0,,2026-12-31T07:07:29Z
+52920270477,1,d372bcdc292afb7a0165,2347,聯強,2347.TW,https://finance.yahoo.com/quote/2347.TW/analysis,1,success,200,3,,2026-12-31T07:07:31Z
+52920270477,1,c58ecd8c258a7ce78dd9,2347,聯強,2347.TW,https://hk.finance.yahoo.com/quote/2347.TW/analysis,1,empty,200,0,,2026-12-31T07:07:33Z
+52920270477,1,9536c2f058b19b52e211,2347,聯強,2347.TW,https://sg.finance.yahoo.com/quote/2347.TW/analysis,1,empty,200,0,,2026-12-31T07:07:36Z
+52920270477,1,87805c4da9153f72b4b6,2405,輔信,2405.TW,https://finance.yahoo.com/quote/2405.TW/analysis,1,empty,200,0,,2026-12-31T07:07:38Z
+52920270477,1,8fc5df2e7883b3110175,2405,輔信,2405.TW,https://hk.finance.yahoo.com/quote/2405.TW/analysis,1,empty,200,0,,2026-12-31T07:07:40Z
+52920270477,1,1424b1a2ec4a71dc7e2d,2405,輔信,2405.TW,https://sg.finance.yahoo.com/quote/2405.TW/analysis,1,empty,200,0,,2026-12-31T07:07:42Z
+52920270477,1,8465c61430ab9ebea1a9,2451,創見,2451.TW,https://finance.yahoo.com/quote/2451.TW/analysis,1,empty,200,0,,2026-12-31T07:07:44Z
+52920270477,1,020e01778f81e8d4a678,2451,創見,2451.TW,https://hk.finance.yahoo.com/quote/2451.TW/analysis,1,empty,200,0,,2026-12-31T07:07:46Z
+52920270477,1,e5c03df1186825d0dd50,2451,創見,2451.TW,https://sg.finance.yahoo.com/quote/2451.TW/analysis,1,empty,200,0,,2026-12-31T07:07:48Z
+52920270477,1,57e166de175378e0bfba,2474,可成,2474.TW,https://finance.yahoo.com/quote/2474.TW/analysis,1,empty,200,0,,2026-12-31T07:07:50Z
+52920270477,1,e023d810cfd68d28304c,2474,可成,2474.TW,https://hk.finance.yahoo.com/quote/2474.TW/analysis,1,success,200,1,,2026-12-31T07:07:51Z
+52920270477,1,563afcccbec38f49926d,2474,可成,2474.TW,https://sg.finance.yahoo.com/quote/2474.TW/analysis,1,empty,200,0,,2026-12-31T07:07:54Z
+52920270477,1,62854bb4a5b78d20676b,3026,禾伸堂,3026.TW,https://finance.yahoo.com/quote/3026.TW/analysis,1,empty,200,0,,2026-12-31T07:07:56Z
+52920270477,1,35709c4e33adcc5e9494,3026,禾伸堂,3026.TW,https://hk.finance.yahoo.com/quote/3026.TW/analysis,1,empty,200,0,,2026-12-31T07:07:58Z
+52920270477,1,c06c9c9e39c8fde95cdf,3026,禾伸堂,3026.TW,https://sg.finance.yahoo.com/quote/3026.TW/analysis,1,empty,200,0,,2026-12-31T07:07:59Z
+52920270477,1,b5cef38913c2d92e99c6,3048,益登,3048.TW,https://finance.yahoo.com/quote/3048.TW/analysis,1,empty,200,0,,2026-12-31T07:08:01Z
+52920270477,1,81bd9442b757bb841e7d,3048,益登,3048.TW,https://hk.finance.yahoo.com/quote/3048.TW/analysis,1,empty,200,0,,2026-12-31T07:08:02Z
+52920270477,1,8a4ea48af7591197d50d,3048,益登,3048.TW,https://sg.finance.yahoo.com/quote/3048.TW/analysis,1,empty,200,0,,2026-12-31T07:08:04Z
+52920270477,1,53cb3bcc99b1e24268ee,3356,奇偶,3356.TW,https://finance.yahoo.com/quote/3356.TW/analysis,1,empty,200,0,,2026-12-31T07:08:05Z
+52920270477,1,596f2cf553c04a63b398,3356,奇偶,3356.TW,https://hk.finance.yahoo.com/quote/3356.TW/analysis,1,empty,200,0,,2026-12-31T07:08:07Z
+52920270477,1,dd46b2e510ac5ae6bf13,3356,奇偶,3356.TW,https://sg.finance.yahoo.com/quote/3356.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsg.finance.yahoo.com%2Fquote%2F3356.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:08:12Z
+52920270477,1,dd46b2e510ac5ae6bf13,3356,奇偶,3356.TW,https://sg.finance.yahoo.com/quote/3356.TW/analysis,2,empty,200,0,,2026-12-31T07:08:13Z
+52920270477,1,eb3d5551a29a62e57c54,5203,訊連,5203.TW,https://finance.yahoo.com/quote/5203.TW/analysis,1,empty,200,0,,2026-12-31T07:08:14Z
+52920270477,1,28faa411ff007dbd6ac2,5203,訊連,5203.TW,https://hk.finance.yahoo.com/quote/5203.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F5203.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:08:20Z
+52920270477,1,28faa411ff007dbd6ac2,5203,訊連,5203.TW,https://hk.finance.yahoo.com/quote/5203.TW/analysis,2,empty,200,0,,2026-12-31T07:08:20Z
+52920270477,1,e4c869c89b2f84a14d3a,5203,訊連,5203.TW,https://sg.finance.yahoo.com/quote/5203.TW/analysis,1,empty,200,0,,2026-12-31T07:08:22Z
+52920270477,1,a9cea183c5e91a855ebf,6462,神盾,6462.TW,https://finance.yahoo.com/quote/6462.TW/analysis,1,empty,200,0,,2026-12-31T07:08:24Z
+52920270477,1,cbade49a559c15ae9a8e,6462,神盾,6462.TW,https://hk.finance.yahoo.com/quote/6462.TW/analysis,1,empty,200,0,,2026-12-31T07:08:25Z
+52920270477,1,23393dc54a21b100d406,6462,神盾,6462.TW,https://sg.finance.yahoo.com/quote/6462.TW/analysis,1,empty,200,0,,2026-12-31T07:08:27Z
+52920270477,1,97559f5552db48287e02,9914,美利達,9914.TW,https://finance.yahoo.com/quote/9914.TW/analysis,1,empty,200,0,,2026-12-31T07:08:29Z
+52920270477,1,cc15e7932ba57e48c276,9914,美利達,9914.TW,https://hk.finance.yahoo.com/quote/9914.TW/analysis,1,empty,200,0,,2026-12-31T07:08:31Z
+52920270477,1,0471d4cdad237048f2b1,9914,美利達,9914.TW,https://sg.finance.yahoo.com/quote/9914.TW/analysis,1,empty,200,0,,2026-12-31T07:08:32Z
+52920270477,1,c1b989e099d2642db5b8,9921,巨大,9921.TW,https://finance.yahoo.com/quote/9921.TW/analysis,1,empty,200,0,,2026-12-31T07:08:34Z
+52920270477,1,173919e7d104705514cf,9921,巨大,9921.TW,https://hk.finance.yahoo.com/quote/9921.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F9921.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:08:41Z
+52920270477,1,173919e7d104705514cf,9921,巨大,9921.TW,https://hk.finance.yahoo.com/quote/9921.TW/analysis,2,empty,200,0,,2026-12-31T07:08:41Z
+52920270477,1,34bd2d4d2fd321acdede,9921,巨大,9921.TW,https://sg.finance.yahoo.com/quote/9921.TW/analysis,1,empty,200,0,,2026-12-31T07:08:42Z
+52920270477,1,4fe3972c8c3160031f57,5434,崇越,5434.TW,https://finance.yahoo.com/quote/5434.TW/analysis,1,empty,200,0,,2026-12-31T07:08:44Z
+52920270477,1,8e998ea44d2521d28c2a,5434,崇越,5434.TW,https://hk.finance.yahoo.com/quote/5434.TW/analysis,1,empty,200,0,,2026-12-31T07:08:45Z
+52920270477,1,e0ebea53a5e18c145af7,5434,崇越,5434.TW,https://sg.finance.yahoo.com/quote/5434.TW/analysis,1,empty,200,0,,2026-12-31T07:08:47Z
+52920270477,1,98081ce0392982163d38,6526,達發,6526.TW,https://finance.yahoo.com/quote/6526.TW/analysis,1,empty,200,0,,2026-12-31T07:08:50Z
+52920270477,1,71a0e1bf8193e6f876d2,6526,達發,6526.TW,https://hk.finance.yahoo.com/quote/6526.TW/analysis,1,empty,200,0,,2026-12-31T07:08:51Z
+52920270477,1,81b8c5a5cd627708b7f8,6526,達發,6526.TW,https://sg.finance.yahoo.com/quote/6526.TW/analysis,1,empty,200,0,,2026-12-31T07:08:53Z
+52920270477,1,74fd5d07c976ebe935c5,5269,祥碩,5269.TW,https://finance.yahoo.com/quote/5269.TW/analysis,1,empty,200,0,,2026-12-31T07:08:55Z
+52920270477,1,b9eae376c85c156821e9,5269,祥碩,5269.TW,https://hk.finance.yahoo.com/quote/5269.TW/analysis,1,empty,200,0,,2026-12-31T07:08:57Z
+52920270477,1,7c2e1bf9260b1a25c8cf,5269,祥碩,5269.TW,https://sg.finance.yahoo.com/quote/5269.TW/analysis,1,success,200,1,,2026-12-31T07:08:58Z
+52920270477,1,eac885c68234b2a1f76b,6695,芯鼎,6695.TW,https://finance.yahoo.com/quote/6695.TW/analysis,1,empty,200,0,,2026-12-31T07:09:00Z
+52920270477,1,046b01baeebe4173acef,6695,芯鼎,6695.TW,https://hk.finance.yahoo.com/quote/6695.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F6695.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:09:06Z
+52920270477,1,046b01baeebe4173acef,6695,芯鼎,6695.TW,https://hk.finance.yahoo.com/quote/6695.TW/analysis,2,empty,200,0,,2026-12-31T07:09:06Z
+52920270477,1,27096d254f4e55368305,6695,芯鼎,6695.TW,https://sg.finance.yahoo.com/quote/6695.TW/analysis,1,empty,200,0,,2026-12-31T07:09:08Z
+52920270477,1,e49716f86c531ef7f8f7,6561,是方,6561.TW,https://finance.yahoo.com/quote/6561.TW/analysis,1,empty,200,0,,2026-12-31T07:09:09Z
+52920270477,1,f611a6f2b38728eabbda,6561,是方,6561.TW,https://hk.finance.yahoo.com/quote/6561.TW/analysis,1,empty,200,0,,2026-12-31T07:09:11Z
+52920270477,1,c9e516d675ae3f2e0c92,6561,是方,6561.TW,https://sg.finance.yahoo.com/quote/6561.TW/analysis,1,empty,200,0,,2026-12-31T07:09:12Z
+52920270477,1,8b5172c574d18f2ece3c,4953,緯軟,4953.TW,https://finance.yahoo.com/quote/4953.TW/analysis,1,empty,200,0,,2026-12-31T07:09:14Z
+52920270477,1,06dd75964c4d92c75ac9,4953,緯軟,4953.TW,https://hk.finance.yahoo.com/quote/4953.TW/analysis,1,empty,200,0,,2026-12-31T07:09:15Z
+52920270477,1,cbae36c1029022356c67,4953,緯軟,4953.TW,https://sg.finance.yahoo.com/quote/4953.TW/analysis,1,empty,200,0,,2026-12-31T07:09:17Z
+52920270477,1,7ce37463c99462fcb816,9917,中保科,9917.TW,https://finance.yahoo.com/quote/9917.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F9917.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:09:22Z
+52920270477,1,7ce37463c99462fcb816,9917,中保科,9917.TW,https://finance.yahoo.com/quote/9917.TW/analysis,2,empty,200,0,,2026-12-31T07:09:22Z
+52920270477,1,0f0572791569016f718d,9917,中保科,9917.TW,https://hk.finance.yahoo.com/quote/9917.TW/analysis,1,empty,200,0,,2026-12-31T07:09:24Z
+52920270477,1,514eda705697ce99fdf1,9917,中保科,9917.TW,https://sg.finance.yahoo.com/quote/9917.TW/analysis,1,empty,200,0,,2026-12-31T07:09:25Z
+52920270477,1,164b7ef96835c8da9f55,3558,神準,3558.TW,https://finance.yahoo.com/quote/3558.TW/analysis,1,empty,200,0,,2026-12-31T07:09:27Z
+52920270477,1,7ac4ac5a670b45585f57,3558,神準,3558.TW,https://hk.finance.yahoo.com/quote/3558.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F3558.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:09:33Z
+52920270477,1,7ac4ac5a670b45585f57,3558,神準,3558.TW,https://hk.finance.yahoo.com/quote/3558.TW/analysis,2,empty,200,0,,2026-12-31T07:09:33Z
+52920270477,1,31ccbcccef27da958dce,3558,神準,3558.TW,https://sg.finance.yahoo.com/quote/3558.TW/analysis,1,empty,200,0,,2026-12-31T07:09:34Z
+52920270477,1,7cb99a6a2b786e303fff,2450,神腦,2450.TW,https://finance.yahoo.com/quote/2450.TW/analysis,1,empty,200,0,,2026-12-31T07:09:36Z
+52920270477,1,e52e5d9f530c2ed15b32,2450,神腦,2450.TW,https://hk.finance.yahoo.com/quote/2450.TW/analysis,1,empty,200,0,,2026-12-31T07:09:39Z
+52920270477,1,dbe28973431ff48ff561,2450,神腦,2450.TW,https://sg.finance.yahoo.com/quote/2450.TW/analysis,1,empty,200,0,,2026-12-31T07:09:40Z
+52920270477,1,4b2d423bd9f4fd02cd34,6613,朋億,6613.TW,https://finance.yahoo.com/quote/6613.TW/analysis,1,empty,200,0,,2026-12-31T07:09:42Z
+52920270477,1,af39419ef5dd5dcf4c03,6613,朋億,6613.TW,https://hk.finance.yahoo.com/quote/6613.TW/analysis,1,empty,200,0,,2026-12-31T07:09:43Z
+52920270477,1,0892c0f58764f7cec586,6613,朋億,6613.TW,https://sg.finance.yahoo.com/quote/6613.TW/analysis,1,empty,200,0,,2026-12-31T07:09:45Z
+52920270477,1,7d389b965455b5fd801d,7703,銳澤,7703.TW,https://finance.yahoo.com/quote/7703.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F7703.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:09:51Z
+52920270477,1,7d389b965455b5fd801d,7703,銳澤,7703.TW,https://finance.yahoo.com/quote/7703.TW/analysis,2,empty,200,0,,2026-12-31T07:09:51Z
+52920270477,1,f980a7104e0621f2ff5d,7703,銳澤,7703.TW,https://hk.finance.yahoo.com/quote/7703.TW/analysis,1,empty,200,0,,2026-12-31T07:09:54Z
+52920270477,1,55bddd1fc21701661745,7703,銳澤,7703.TW,https://sg.finance.yahoo.com/quote/7703.TW/analysis,1,empty,200,0,,2026-12-31T07:09:56Z
+52920270477,1,bcad05b6f85d6ff32a2d,3158,嘉實,3158.TW,https://finance.yahoo.com/quote/3158.TW/analysis,1,empty,200,0,,2026-12-31T07:09:57Z
+52920270477,1,5931d6f55a70f9b9ac98,3158,嘉實,3158.TW,https://hk.finance.yahoo.com/quote/3158.TW/analysis,1,empty,200,0,,2026-12-31T07:09:59Z
+52920270477,1,717dbede7c5fbeceede8,3158,嘉實,3158.TW,https://sg.finance.yahoo.com/quote/3158.TW/analysis,1,empty,200,0,,2026-12-31T07:10:00Z
+52920270477,1,569ff3ee091860df2121,6035,悠遊卡,6035.TW,https://finance.yahoo.com/quote/6035.TW/analysis,1,empty,200,0,,2026-12-31T07:10:02Z
+52920270477,1,63e41da62bcdc09b8a66,6035,悠遊卡,6035.TW,https://hk.finance.yahoo.com/quote/6035.TW/analysis,1,empty,200,0,,2026-12-31T07:10:05Z
+52920270477,1,ae084c450c5ec84d8044,6035,悠遊卡,6035.TW,https://sg.finance.yahoo.com/quote/6035.TW/analysis,1,empty,200,0,,2026-12-31T07:10:07Z
+52920270477,1,2513c2c4bad9de0847e3,5904,寶雅,5904.TW,https://finance.yahoo.com/quote/5904.TW/analysis,1,empty,200,0,,2026-12-31T07:10:10Z
+52920270477,1,e94c1b4eeb14b8f62425,5904,寶雅,5904.TW,https://hk.finance.yahoo.com/quote/5904.TW/analysis,1,empty,200,0,,2026-12-31T07:10:12Z
+52920270477,1,9d2fb2205fa3bcaff0a8,5904,寶雅,5904.TW,https://sg.finance.yahoo.com/quote/5904.TW/analysis,1,empty,200,0,,2026-12-31T07:10:13Z
+52920270477,1,ce5e3225149c01d20273,6182,合晶,6182.TW,https://finance.yahoo.com/quote/6182.TW/analysis,1,empty,200,0,,2026-12-31T07:10:15Z
+52920270477,1,df18c02877f119ef9fb1,6182,合晶,6182.TW,https://hk.finance.yahoo.com/quote/6182.TW/analysis,1,empty,200,0,,2026-12-31T07:10:17Z
+52920270477,1,c88b7263db0c4d625290,6182,合晶,6182.TW,https://sg.finance.yahoo.com/quote/6182.TW/analysis,1,empty,200,0,,2026-12-31T07:10:20Z
+52920270477,1,789d146211940c495f7f,6962,奕力-KY,6962.TW,https://finance.yahoo.com/quote/6962.TW/analysis,1,empty,200,0,,2026-12-31T07:10:21Z
+52920270477,1,8f47131ac0ba840858a9,6962,奕力-KY,6962.TW,https://hk.finance.yahoo.com/quote/6962.TW/analysis,1,empty,200,0,,2026-12-31T07:10:23Z
+52920270477,1,d02e2964f3ef2473b1ac,6962,奕力-KY,6962.TW,https://sg.finance.yahoo.com/quote/6962.TW/analysis,1,empty,200,0,,2026-12-31T07:10:25Z
+52920270477,1,11f45591cb47ddec4598,6757,台灣虎航,6757.TW,https://finance.yahoo.com/quote/6757.TW/analysis,1,empty,200,0,,2026-12-31T07:10:26Z
+52920270477,1,0a75a46e6e45d762af94,6757,台灣虎航,6757.TW,https://hk.finance.yahoo.com/quote/6757.TW/analysis,1,empty,200,0,,2026-12-31T07:10:28Z
+52920270477,1,015d3604f2f50f8f9757,6757,台灣虎航,6757.TW,https://sg.finance.yahoo.com/quote/6757.TW/analysis,1,empty,200,0,,2026-12-31T07:10:29Z
+52920270477,1,19cffc633e050b1709c4,7794,宏碁智新,7794.TW,https://finance.yahoo.com/quote/7794.TW/analysis,1,empty,200,0,,2026-12-31T07:10:32Z
+52920270477,1,a2aafc884b1a07f44d64,7794,宏碁智新,7794.TW,https://hk.finance.yahoo.com/quote/7794.TW/analysis,1,empty,200,0,,2026-12-31T07:10:35Z
+52920270477,1,15b59260f2eb7216dc11,7794,宏碁智新,7794.TW,https://sg.finance.yahoo.com/quote/7794.TW/analysis,1,empty,200,0,,2026-12-31T07:10:37Z
+52920270477,1,4da7b3260aa4e1cfcffe,6996,力領科技,6996.TW,https://finance.yahoo.com/quote/6996.TW/analysis,1,empty,200,0,,2026-12-31T07:10:41Z
+52920270477,1,8a3b8bdec4a9cd1d0698,6996,力領科技,6996.TW,https://hk.finance.yahoo.com/quote/6996.TW/analysis,1,empty,200,0,,2026-12-31T07:10:43Z
+52920270477,1,30804922b6f135aef206,6996,力領科技,6996.TW,https://sg.finance.yahoo.com/quote/6996.TW/analysis,1,empty,200,0,,2026-12-31T07:10:45Z
+52920270477,1,819a8e3a8ebdcfd94657,8016,矽創,8016.TW,https://finance.yahoo.com/quote/8016.TW/analysis,1,empty,200,0,,2026-12-31T07:10:47Z
+52920270477,1,fddf37f3cb67ef735e0e,8016,矽創,8016.TW,https://hk.finance.yahoo.com/quote/8016.TW/analysis,1,empty,200,0,,2026-12-31T07:10:48Z
+52920270477,1,a1ae06775b01d8dfe8da,8016,矽創,8016.TW,https://sg.finance.yahoo.com/quote/8016.TW/analysis,1,empty,200,0,,2026-12-31T07:10:50Z
+52920270477,1,cdcd81e964792aba0e58,8045,達運光電,8045.TW,https://finance.yahoo.com/quote/8045.TW/analysis,1,empty,200,0,,2026-12-31T07:10:52Z
+52920270477,1,83084a92fe3f2af1fbd2,8045,達運光電,8045.TW,https://hk.finance.yahoo.com/quote/8045.TW/analysis,1,empty,200,0,,2026-12-31T07:10:54Z
+52920270477,1,402b58990b6c308f3f23,8045,達運光電,8045.TW,https://sg.finance.yahoo.com/quote/8045.TW/analysis,1,empty,200,0,,2026-12-31T07:10:55Z
+52920270477,1,1c887c1c68640d0eaa15,7704,明遠精密,7704.TW,https://finance.yahoo.com/quote/7704.TW/analysis,1,empty,200,0,,2026-12-31T07:10:57Z
+52920270477,1,97a33e75fbfff60caf19,7704,明遠精密,7704.TW,https://hk.finance.yahoo.com/quote/7704.TW/analysis,1,empty,200,0,,2026-12-31T07:10:59Z
+52920270477,1,14acb94ed9d74df58d40,7704,明遠精密,7704.TW,https://sg.finance.yahoo.com/quote/7704.TW/analysis,1,empty,200,0,,2026-12-31T07:11:01Z
+52920270477,1,cd43a71a89d2a0fd6fad,6997,博弘,6997.TW,https://finance.yahoo.com/quote/6997.TW/analysis,1,empty,200,0,,2026-12-31T07:11:04Z
+52920270477,1,5517b0940c76e1fcb31e,6997,博弘,6997.TW,https://hk.finance.yahoo.com/quote/6997.TW/analysis,1,empty,200,0,,2026-12-31T07:11:05Z
+52920270477,1,3a082cfdf2603a1826ed,6997,博弘,6997.TW,https://sg.finance.yahoo.com/quote/6997.TW/analysis,1,empty,200,0,,2026-12-31T07:11:08Z
+52920270477,1,822d9044830482a5cb6e,4749,新應材,4749.TW,https://finance.yahoo.com/quote/4749.TW/analysis,1,empty,200,0,,2026-12-31T07:11:09Z
+52920270477,1,96fea32a26de5865b2aa,4749,新應材,4749.TW,https://hk.finance.yahoo.com/quote/4749.TW/analysis,1,empty,200,0,,2026-12-31T07:11:12Z
+52920270477,1,8c5ade852b28d2d81a22,4749,新應材,4749.TW,https://sg.finance.yahoo.com/quote/4749.TW/analysis,1,empty,200,0,,2026-12-31T07:11:14Z
+52920270477,1,0488450ab917b1101dd2,7747,昕奇雲端,7747.TW,https://finance.yahoo.com/quote/7747.TW/analysis,1,empty,200,0,,2026-12-31T07:11:15Z
+52920270477,1,83981a9591a49a01381a,7747,昕奇雲端,7747.TW,https://hk.finance.yahoo.com/quote/7747.TW/analysis,1,empty,200,0,,2026-12-31T07:11:17Z
+52920270477,1,bf1bc6d9e64821f687db,7747,昕奇雲端,7747.TW,https://sg.finance.yahoo.com/quote/7747.TW/analysis,1,empty,200,0,,2026-12-31T07:11:19Z
+52920270477,1,8841471f3678169edb14,6425,易發,6425.TW,https://finance.yahoo.com/quote/6425.TW/analysis,1,empty,200,0,,2026-12-31T07:11:21Z
+52920270477,1,d4790c6784aed2feb8c3,6425,易發,6425.TW,https://hk.finance.yahoo.com/quote/6425.TW/analysis,1,empty,200,0,,2026-12-31T07:11:23Z
+52920270477,1,c536afb2451f5bb4b016,6425,易發,6425.TW,https://sg.finance.yahoo.com/quote/6425.TW/analysis,1,empty,200,0,,2026-12-31T07:11:24Z
+52920270477,1,ac4f463c81f9197d191a,7712,博盛半導體,7712.TW,https://finance.yahoo.com/quote/7712.TW/analysis,1,empty,200,0,,2026-12-31T07:11:26Z
+52920270477,1,14c88820138140243617,7712,博盛半導體,7712.TW,https://hk.finance.yahoo.com/quote/7712.TW/analysis,1,empty,200,0,,2026-12-31T07:11:29Z
+52920270477,1,5abe2b950c6d3c317b99,7712,博盛半導體,7712.TW,https://sg.finance.yahoo.com/quote/7712.TW/analysis,1,empty,200,0,,2026-12-31T07:11:30Z
+52920270477,1,654b66888fda5602fa72,6811,宏碁資訊,6811.TW,https://finance.yahoo.com/quote/6811.TW/analysis,1,empty,200,0,,2026-12-31T07:11:32Z
+52920270477,1,40f551da7ce472646941,6811,宏碁資訊,6811.TW,https://hk.finance.yahoo.com/quote/6811.TW/analysis,1,empty,200,0,,2026-12-31T07:11:34Z
+52920270477,1,175f6d7ff795ea89b691,6811,宏碁資訊,6811.TW,https://sg.finance.yahoo.com/quote/6811.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsg.finance.yahoo.com%2Fquote%2F6811.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:11:39Z
+52920270477,1,175f6d7ff795ea89b691,6811,宏碁資訊,6811.TW,https://sg.finance.yahoo.com/quote/6811.TW/analysis,2,empty,200,0,,2026-12-31T07:11:39Z
+52920270477,1,ccbcd5c1837b65b4bb16,3029,零壹,3029.TW,https://finance.yahoo.com/quote/3029.TW/analysis,1,empty,200,0,,2026-12-31T07:11:41Z
+52920270477,1,b50eddb9897fe9715d58,3029,零壹,3029.TW,https://hk.finance.yahoo.com/quote/3029.TW/analysis,1,empty,200,0,,2026-12-31T07:11:43Z
+52920270477,1,fb2b1b7b5e6b58ebf0a7,3029,零壹,3029.TW,https://sg.finance.yahoo.com/quote/3029.TW/analysis,1,empty,200,0,,2026-12-31T07:11:44Z
+52920270477,1,1a70265454b4cf93e761,6690,安碁資訊,6690.TW,https://finance.yahoo.com/quote/6690.TW/analysis,1,empty,200,0,,2026-12-31T07:11:46Z
+52920270477,1,83990dce5a9a1f1be3cb,6690,安碁資訊,6690.TW,https://hk.finance.yahoo.com/quote/6690.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F6690.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:11:52Z
+52920270477,1,83990dce5a9a1f1be3cb,6690,安碁資訊,6690.TW,https://hk.finance.yahoo.com/quote/6690.TW/analysis,2,empty,200,0,,2026-12-31T07:11:52Z
+52920270477,1,8406d67c312dee4f9e56,6690,安碁資訊,6690.TW,https://sg.finance.yahoo.com/quote/6690.TW/analysis,1,empty,200,0,,2026-12-31T07:11:54Z
+52920270477,1,8772840662d4c059b5b9,6763,綠界科技,6763.TW,https://finance.yahoo.com/quote/6763.TW/analysis,1,empty,200,0,,2026-12-31T07:11:57Z
+52920270477,1,2b14c41ca9d9961dafba,6763,綠界科技,6763.TW,https://hk.finance.yahoo.com/quote/6763.TW/analysis,1,empty,200,0,,2026-12-31T07:11:58Z
+52920270477,1,0c55de271289ac93071f,6763,綠界科技,6763.TW,https://sg.finance.yahoo.com/quote/6763.TW/analysis,1,empty,200,0,,2026-12-31T07:12:00Z
+52920270477,1,a0863e030ea275c5a7e7,6751,智聯服務,6751.TW,https://finance.yahoo.com/quote/6751.TW/analysis,1,empty,200,0,,2026-12-31T07:12:02Z
+52920270477,1,606c18939b3653efb42f,6751,智聯服務,6751.TW,https://hk.finance.yahoo.com/quote/6751.TW/analysis,1,empty,200,0,,2026-12-31T07:12:04Z
+52920270477,1,c5b425c09429126cd04e,6751,智聯服務,6751.TW,https://sg.finance.yahoo.com/quote/6751.TW/analysis,1,empty,200,0,,2026-12-31T07:12:05Z
+52920270477,1,8ae4943e7bdbdd507f3e,6442,光聖,6442.TW,https://finance.yahoo.com/quote/6442.TW/analysis,1,empty,200,0,,2026-12-31T07:12:07Z
+52920270477,1,eea7dd3c00a10f34af41,6442,光聖,6442.TW,https://hk.finance.yahoo.com/quote/6442.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F6442.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:12:13Z
+52920270477,1,eea7dd3c00a10f34af41,6442,光聖,6442.TW,https://hk.finance.yahoo.com/quote/6442.TW/analysis,2,empty,200,0,,2026-12-31T07:12:13Z
+52920270477,1,71d4cdc44b9be1c60dc8,6442,光聖,6442.TW,https://sg.finance.yahoo.com/quote/6442.TW/analysis,1,empty,200,0,,2026-12-31T07:12:15Z
+52920270477,1,56d5086d21a6a6bf0e42,8454,富邦媒,8454.TW,https://finance.yahoo.com/quote/8454.TW/analysis,1,empty,200,0,,2026-12-31T07:12:17Z
+52920270477,1,57c965f69df31cb7a2db,8454,富邦媒,8454.TW,https://hk.finance.yahoo.com/quote/8454.TW/analysis,1,empty,200,0,,2026-12-31T07:12:18Z
+52920270477,1,e810ab8900204bba0a71,8454,富邦媒,8454.TW,https://sg.finance.yahoo.com/quote/8454.TW/analysis,1,empty,200,0,,2026-12-31T07:12:20Z
+52920270477,1,250cb6eba64d53502f2c,2332,友訊,2332.TW,https://finance.yahoo.com/quote/2332.TW/analysis,1,empty,200,0,,2026-12-31T07:12:21Z
+52920270477,1,3bce9d3433d981148068,2332,友訊,2332.TW,https://hk.finance.yahoo.com/quote/2332.TW/analysis,1,empty,200,0,,2026-12-31T07:12:24Z
+52920270477,1,ae3fbc4b544ebba53708,2332,友訊,2332.TW,https://sg.finance.yahoo.com/quote/2332.TW/analysis,1,empty,200,0,,2026-12-31T07:12:26Z
+52920270477,1,287aa76a90b8e74ad126,7805,威聯通,7805.TW,https://finance.yahoo.com/quote/7805.TW/analysis,1,empty,200,0,,2026-12-31T07:12:27Z
+52920270477,1,f3e71379378c394480f9,7805,威聯通,7805.TW,https://hk.finance.yahoo.com/quote/7805.TW/analysis,1,empty,200,0,,2026-12-31T07:12:29Z
+52920270477,1,fcfb79b75f54737e3471,7805,威聯通,7805.TW,https://sg.finance.yahoo.com/quote/7805.TW/analysis,1,empty,200,0,,2026-12-31T07:12:31Z
+52920270477,1,d616a172264bcfbdacc0,5536,聖暉,5536.TW,https://finance.yahoo.com/quote/5536.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F5536.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:12:37Z
+52920270477,1,d616a172264bcfbdacc0,5536,聖暉,5536.TW,https://finance.yahoo.com/quote/5536.TW/analysis,2,empty,200,0,,2026-12-31T07:12:38Z
+52920270477,1,82cee11eda8a1c8ecbc8,5536,聖暉,5536.TW,https://hk.finance.yahoo.com/quote/5536.TW/analysis,1,empty,200,0,,2026-12-31T07:12:39Z
+52920270477,1,c7946c405ede9d04ae4f,5536,聖暉,5536.TW,https://sg.finance.yahoo.com/quote/5536.TW/analysis,1,empty,200,0,,2026-12-31T07:12:41Z
+52920270477,1,a98055e3fff56adbcdab,6125,廣運,6125.TW,https://finance.yahoo.com/quote/6125.TW/analysis,1,empty,200,0,,2026-12-31T07:12:44Z
+52920270477,1,cebd7474950a5d32548a,6125,廣運,6125.TW,https://hk.finance.yahoo.com/quote/6125.TW/analysis,1,empty,200,0,,2026-12-31T07:12:46Z
+52920270477,1,e8cb1829a386b4054461,6125,廣運,6125.TW,https://sg.finance.yahoo.com/quote/6125.TW/analysis,1,empty,200,0,,2026-12-31T07:12:48Z
+52920270477,1,a96ef65c20a2af5901b7,2359,所羅門,2359.TW,https://finance.yahoo.com/quote/2359.TW/analysis,1,empty,200,0,,2026-12-31T07:12:49Z
+52920270477,1,610558385a05c1ddce68,2359,所羅門,2359.TW,https://hk.finance.yahoo.com/quote/2359.TW/analysis,1,empty,200,0,,2026-12-31T07:12:51Z
+52920270477,1,bc1bc0d4afa949d64b31,2359,所羅門,2359.TW,https://sg.finance.yahoo.com/quote/2359.TW/analysis,1,empty,200,0,,2026-12-31T07:12:52Z
+52920270477,1,48f6b9acdf240ededbc0,6506,雙邦,6506.TW,https://finance.yahoo.com/quote/6506.TW/analysis,1,empty,200,0,,2026-12-31T07:12:54Z
+52920270477,1,d361c450be91b733960a,6506,雙邦,6506.TW,https://hk.finance.yahoo.com/quote/6506.TW/analysis,1,empty,200,0,,2026-12-31T07:12:55Z
+52920270477,1,9ba8cdea0d0db248192f,6506,雙邦,6506.TW,https://sg.finance.yahoo.com/quote/6506.TW/analysis,1,empty,200,0,,2026-12-31T07:12:57Z
+52920270477,1,ee0dd150fd8afa73ed23,3293,鈊象,3293.TW,https://finance.yahoo.com/quote/3293.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F3293.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:13:03Z
+52920270477,1,ee0dd150fd8afa73ed23,3293,鈊象,3293.TW,https://finance.yahoo.com/quote/3293.TW/analysis,2,empty,200,0,,2026-12-31T07:13:03Z
+52920270477,1,a6b9db10018be1292dac,3293,鈊象,3293.TW,https://hk.finance.yahoo.com/quote/3293.TW/analysis,1,empty,200,0,,2026-12-31T07:13:05Z
+52920270477,1,f0a8e61a9b900dfb30e2,3293,鈊象,3293.TW,https://sg.finance.yahoo.com/quote/3293.TW/analysis,1,empty,200,0,,2026-12-31T07:13:06Z
+52920270477,1,84799901c288e3fc0a49,5274,信驊,5274.TW,https://finance.yahoo.com/quote/5274.TW/analysis,1,empty,200,0,,2026-12-31T07:13:08Z
+52920270477,1,941af71d055e32e49164,5274,信驊,5274.TW,https://hk.finance.yahoo.com/quote/5274.TW/analysis,1,empty,200,0,,2026-12-31T07:13:10Z
+52920270477,1,f50033c3c389e9088a90,5274,信驊,5274.TW,https://sg.finance.yahoo.com/quote/5274.TW/analysis,1,empty,200,0,,2026-12-31T07:13:12Z
+52920270477,1,82347607a4710547cf67,2603,長榮,2603.TW,https://finance.yahoo.com/quote/2603.TW/analysis,1,empty,200,0,,2026-12-31T07:13:14Z
+52920270477,1,e6870a68f2c92bd52ffe,2603,長榮,2603.TW,https://hk.finance.yahoo.com/quote/2603.TW/analysis,1,empty,200,0,,2026-12-31T07:13:15Z
+52920270477,1,f2e612d0510e5aa4a7d1,2603,長榮,2603.TW,https://sg.finance.yahoo.com/quote/2603.TW/analysis,1,empty,200,0,,2026-12-31T07:13:17Z
+52920270477,1,e751e467a6cb5552a6f4,7547,碩網,7547.TW,https://finance.yahoo.com/quote/7547.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F7547.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:13:25Z
+52920270477,1,e751e467a6cb5552a6f4,7547,碩網,7547.TW,https://finance.yahoo.com/quote/7547.TW/analysis,2,empty,200,0,,2026-12-31T07:13:25Z
+52920270477,1,5107e1ad953f93cc8eb0,7547,碩網,7547.TW,https://hk.finance.yahoo.com/quote/7547.TW/analysis,1,empty,200,0,,2026-12-31T07:13:27Z
+52920270477,1,490edd126c477cd17b7f,7547,碩網,7547.TW,https://sg.finance.yahoo.com/quote/7547.TW/analysis,1,empty,200,0,,2026-12-31T07:13:28Z
+52920270477,1,df652f6dd66d3b4cc32e,7736,虎山,7736.TW,https://finance.yahoo.com/quote/7736.TW/analysis,1,empty,200,0,,2026-12-31T07:13:30Z
+52920270477,1,35e7a3a3a8f5b14ecfd6,7736,虎山,7736.TW,https://hk.finance.yahoo.com/quote/7736.TW/analysis,1,empty,200,0,,2026-12-31T07:13:32Z
+52920270477,1,ebda594c885b456aa326,7736,虎山,7736.TW,https://sg.finance.yahoo.com/quote/7736.TW/analysis,1,empty,200,0,,2026-12-31T07:13:33Z
+52920270477,1,e6a5c2b7a3d8cf9f0a11,7732,金興精密,7732.TW,https://finance.yahoo.com/quote/7732.TW/analysis,1,empty,200,0,,2026-12-31T07:13:35Z
+52920270477,1,1b2e5ce3216289a2c11e,7732,金興精密,7732.TW,https://hk.finance.yahoo.com/quote/7732.TW/analysis,1,empty,200,0,,2026-12-31T07:13:37Z
+52920270477,1,3ae0b66cd156bff45320,7732,金興精密,7732.TW,https://sg.finance.yahoo.com/quote/7732.TW/analysis,1,empty,200,0,,2026-12-31T07:13:39Z
+52920270477,1,e5901e9ac834755f6598,7769,鴻勁,7769.TW,https://finance.yahoo.com/quote/7769.TW/analysis,1,empty,200,0,,2026-12-31T07:13:41Z
+52920270477,1,728a1111c05ef223ae98,7769,鴻勁,7769.TW,https://hk.finance.yahoo.com/quote/7769.TW/analysis,1,empty,200,0,,2026-12-31T07:13:42Z
+52920270477,1,74cf9fef5e160c16e82d,7769,鴻勁,7769.TW,https://sg.finance.yahoo.com/quote/7769.TW/analysis,1,empty,200,0,,2026-12-31T07:13:44Z
+52920270477,1,bea0ce1c3d8da62c8b60,2383,台光電,2383.TW,https://finance.yahoo.com/quote/2383.TW/analysis,1,empty,200,0,,2026-12-31T07:13:45Z
+52920270477,1,f8e75aee3eadcf7ecaf0,2383,台光電,2383.TW,https://hk.finance.yahoo.com/quote/2383.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F2383.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:13:52Z
+52920270477,1,f8e75aee3eadcf7ecaf0,2383,台光電,2383.TW,https://hk.finance.yahoo.com/quote/2383.TW/analysis,2,empty,200,0,,2026-12-31T07:13:52Z
+52920270477,1,78fa4e61a91e9d550cd8,2383,台光電,2383.TW,https://sg.finance.yahoo.com/quote/2383.TW/analysis,1,empty,200,0,,2026-12-31T07:13:53Z
+52920270477,1,d45307cd6dafe378d54b,7709,榮田,7709.TW,https://finance.yahoo.com/quote/7709.TW/analysis,1,empty,200,0,,2026-12-31T07:13:55Z
+52920270477,1,21155667d90ffb8428ce,7709,榮田,7709.TW,https://hk.finance.yahoo.com/quote/7709.TW/analysis,1,empty,200,0,,2026-12-31T07:13:57Z
+52920270477,1,919a86416bd67be9b4ef,7709,榮田,7709.TW,https://sg.finance.yahoo.com/quote/7709.TW/analysis,1,empty,200,0,,2026-12-31T07:13:58Z
+52920270477,1,c80a491e29de3c2847cd,3260,威剛,3260.TW,https://finance.yahoo.com/quote/3260.TW/analysis,1,empty,200,0,,2026-12-31T07:14:00Z
+52920270477,1,592a02ef810d8f9836a4,3260,威剛,3260.TW,https://hk.finance.yahoo.com/quote/3260.TW/analysis,1,empty,200,0,,2026-12-31T07:14:02Z
+52920270477,1,bfe3b4148d7a50ef7ce2,3260,威剛,3260.TW,https://sg.finance.yahoo.com/quote/3260.TW/analysis,1,empty,200,0,,2026-12-31T07:14:03Z
+52920270477,1,d37f0cedbf094a1c4fe0,3467,台灣精材,3467.TW,https://finance.yahoo.com/quote/3467.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F3467.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:14:08Z
+52920270477,1,d37f0cedbf094a1c4fe0,3467,台灣精材,3467.TW,https://finance.yahoo.com/quote/3467.TW/analysis,2,empty,200,0,,2026-12-31T07:14:09Z
+52920270477,1,eff4c6c6282984e417ed,3467,台灣精材,3467.TW,https://hk.finance.yahoo.com/quote/3467.TW/analysis,1,empty,200,0,,2026-12-31T07:14:10Z
+52920270477,1,be2ca74f9ca0dd11d531,3467,台灣精材,3467.TW,https://sg.finance.yahoo.com/quote/3467.TW/analysis,1,empty,200,0,,2026-12-31T07:14:12Z
+52920270477,1,9a76cff22339fc715734,6597,立誠,6597.TW,https://finance.yahoo.com/quote/6597.TW/analysis,1,empty,200,0,,2026-12-31T07:14:13Z
+52920270477,1,aed5fa15abf48130f384,6597,立誠,6597.TW,https://hk.finance.yahoo.com/quote/6597.TW/analysis,1,empty,200,0,,2026-12-31T07:14:15Z
+52920270477,1,7581b9ec4cb5fcc74d50,6597,立誠,6597.TW,https://sg.finance.yahoo.com/quote/6597.TW/analysis,1,empty,200,0,,2026-12-31T07:14:17Z
+52920270477,1,4bfd144f1b3610c3eab6,6925,意藍,6925.TW,https://finance.yahoo.com/quote/6925.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F6925.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:14:22Z
+52920270477,1,4bfd144f1b3610c3eab6,6925,意藍,6925.TW,https://finance.yahoo.com/quote/6925.TW/analysis,2,empty,200,0,,2026-12-31T07:14:22Z
+52920270477,1,4ad4672c1a676a5c1b57,6925,意藍,6925.TW,https://hk.finance.yahoo.com/quote/6925.TW/analysis,1,empty,200,0,,2026-12-31T07:14:24Z
+52920270477,1,f6fb1898d484ca67ae2d,6925,意藍,6925.TW,https://sg.finance.yahoo.com/quote/6925.TW/analysis,1,empty,200,0,,2026-12-31T07:14:25Z
+52920270477,1,0a0b19e76b7e046c7539,2449,京元電子,2449.TW,https://finance.yahoo.com/quote/2449.TW/analysis,1,empty,200,0,,2026-12-31T07:14:27Z
+52920270477,1,fef71976a03fd3e765a2,2449,京元電子,2449.TW,https://hk.finance.yahoo.com/quote/2449.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F2449.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:14:33Z
+52920270477,1,fef71976a03fd3e765a2,2449,京元電子,2449.TW,https://hk.finance.yahoo.com/quote/2449.TW/analysis,2,empty,200,0,,2026-12-31T07:14:33Z
+52920270477,1,d2f95eb1bbba4d73316e,2449,京元電子,2449.TW,https://sg.finance.yahoo.com/quote/2449.TW/analysis,1,empty,200,0,,2026-12-31T07:14:34Z
+52920270477,1,1a069718bf895737f369,2345,智邦,2345.TW,https://finance.yahoo.com/quote/2345.TW/analysis,1,empty,200,0,,2026-12-31T07:14:36Z
+52920270477,1,767adac4af920c5b951a,2345,智邦,2345.TW,https://hk.finance.yahoo.com/quote/2345.TW/analysis,1,empty,200,0,,2026-12-31T07:14:38Z
+52920270477,1,d29e6ade44133ca05e18,2345,智邦,2345.TW,https://sg.finance.yahoo.com/quote/2345.TW/analysis,1,empty,200,0,,2026-12-31T07:14:40Z
+52920270477,1,6e60f49a477cda1a68fd,6510,精測,6510.TW,https://finance.yahoo.com/quote/6510.TW/analysis,1,empty,200,0,,2026-12-31T07:14:41Z
+52920270477,1,64e61e526428e8e5696a,6510,精測,6510.TW,https://hk.finance.yahoo.com/quote/6510.TW/analysis,1,empty,200,0,,2026-12-31T07:14:43Z
+52920270477,1,e555e87c44eb414fbfd9,6510,精測,6510.TW,https://sg.finance.yahoo.com/quote/6510.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsg.finance.yahoo.com%2Fquote%2F6510.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:14:49Z
+52920270477,1,e555e87c44eb414fbfd9,6510,精測,6510.TW,https://sg.finance.yahoo.com/quote/6510.TW/analysis,2,empty,200,0,,2026-12-31T07:14:49Z
+52920270477,1,8f0f7767ca038026b0c2,3661,世芯-KY,3661.TW,https://finance.yahoo.com/quote/3661.TW/analysis,1,empty,200,0,,2026-12-31T07:14:51Z
+52920270477,1,d5daee12dc20f76ef180,3661,世芯-KY,3661.TW,https://hk.finance.yahoo.com/quote/3661.TW/analysis,1,empty,200,0,,2026-12-31T07:14:52Z
+52920270477,1,08094cc77b4968f8e1f2,3661,世芯-KY,3661.TW,https://sg.finance.yahoo.com/quote/3661.TW/analysis,1,empty,200,0,,2026-12-31T07:14:54Z
+52920270477,1,32113f52fee191b5a6b7,2881,富邦金,2881.TW,https://finance.yahoo.com/quote/2881.TW/analysis,1,empty,200,0,,2026-12-31T07:14:56Z
+52920270477,1,8a14c03754a509bb21cb,2881,富邦金,2881.TW,https://hk.finance.yahoo.com/quote/2881.TW/analysis,1,empty,200,0,,2026-12-31T07:14:57Z
+52920270477,1,8a319056b3cd947bee4b,2881,富邦金,2881.TW,https://sg.finance.yahoo.com/quote/2881.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsg.finance.yahoo.com%2Fquote%2F2881.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:15:03Z
+52920270477,1,8a319056b3cd947bee4b,2881,富邦金,2881.TW,https://sg.finance.yahoo.com/quote/2881.TW/analysis,2,empty,200,0,,2026-12-31T07:15:03Z
+52920270477,1,31d9d095e79efccfb540,2882,國泰金,2882.TW,https://finance.yahoo.com/quote/2882.TW/analysis,1,empty,200,0,,2026-12-31T07:15:05Z
+52920270477,1,981794bf6c40348bef6e,2882,國泰金,2882.TW,https://hk.finance.yahoo.com/quote/2882.TW/analysis,1,success,200,1,,2026-12-31T07:15:06Z
+52920270477,1,1b2d47d52da51ea5bc6e,2882,國泰金,2882.TW,https://sg.finance.yahoo.com/quote/2882.TW/analysis,1,empty,200,0,,2026-12-31T07:15:08Z
+52920270477,1,d1154e9cca8005deacfd,2891,中信金,2891.TW,https://finance.yahoo.com/quote/2891.TW/analysis,1,empty,200,0,,2026-12-31T07:15:10Z
+52920270477,1,6b13657b0fcc33f97cef,2891,中信金,2891.TW,https://hk.finance.yahoo.com/quote/2891.TW/analysis,1,success,200,1,,2026-12-31T07:15:12Z
+52920270477,1,3897a161ec472178b3d2,2891,中信金,2891.TW,https://sg.finance.yahoo.com/quote/2891.TW/analysis,1,empty,200,0,,2026-12-31T07:15:13Z
+52920270477,1,e69f396442cabc2cc7d1,2884,玉山金,2884.TW,https://finance.yahoo.com/quote/2884.TW/analysis,1,empty,200,0,,2026-12-31T07:15:15Z
+52920270477,1,1f42e29091af918365ba,2884,玉山金,2884.TW,https://hk.finance.yahoo.com/quote/2884.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F2884.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:15:20Z
+52920270477,1,1f42e29091af918365ba,2884,玉山金,2884.TW,https://hk.finance.yahoo.com/quote/2884.TW/analysis,2,empty,200,0,,2026-12-31T07:15:20Z
+52920270477,1,e798633bcf54cc63786a,2884,玉山金,2884.TW,https://sg.finance.yahoo.com/quote/2884.TW/analysis,1,empty,200,0,,2026-12-31T07:15:23Z
+52920270477,1,ef3ddc256afc0d1a98e5,3711,日月光投控,3711.TW,https://finance.yahoo.com/quote/3711.TW/analysis,1,empty,200,0,,2026-12-31T07:15:25Z
+52920270477,1,9950d45a2d3bf5b81539,3711,日月光投控,3711.TW,https://hk.finance.yahoo.com/quote/3711.TW/analysis,1,empty,200,0,,2026-12-31T07:15:27Z
+52920270477,1,aff8d8b652e51f0c50f0,3711,日月光投控,3711.TW,https://sg.finance.yahoo.com/quote/3711.TW/analysis,1,empty,200,0,,2026-12-31T07:15:28Z
+52920270477,1,cadf5dc141467155a061,2408,南亞科,2408.TW,https://finance.yahoo.com/quote/2408.TW/analysis,1,empty,200,0,,2026-12-31T07:15:30Z
+52920270477,1,af5d32ce6cfbc16b5bbe,2408,南亞科,2408.TW,https://hk.finance.yahoo.com/quote/2408.TW/analysis,1,empty,200,0,,2026-12-31T07:15:31Z
+52920270477,1,10b72bdc12377d48fa92,2408,南亞科,2408.TW,https://sg.finance.yahoo.com/quote/2408.TW/analysis,1,empty,200,0,,2026-12-31T07:15:33Z
+52920270477,1,cfa64e252e482c0c7116,2360,致茂,2360.TW,https://finance.yahoo.com/quote/2360.TW/analysis,1,empty,200,0,,2026-12-31T07:15:34Z
+52920270477,1,fc438309cafa20f5a67b,2360,致茂,2360.TW,https://hk.finance.yahoo.com/quote/2360.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F2360.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:15:40Z
+52920270477,1,fc438309cafa20f5a67b,2360,致茂,2360.TW,https://hk.finance.yahoo.com/quote/2360.TW/analysis,2,empty,200,0,,2026-12-31T07:15:40Z
+52920270477,1,a972a8feba03d8278538,2360,致茂,2360.TW,https://sg.finance.yahoo.com/quote/2360.TW/analysis,1,empty,200,0,,2026-12-31T07:15:41Z
+52920270477,1,688a8226032b72eb0aad,3653,健策,3653.TW,https://finance.yahoo.com/quote/3653.TW/analysis,1,empty,200,0,,2026-12-31T07:15:43Z
+52920270477,1,bb3e24b3811b81073c62,3653,健策,3653.TW,https://hk.finance.yahoo.com/quote/3653.TW/analysis,1,empty,200,0,,2026-12-31T07:15:45Z
+52920270477,1,a2103562abeefa1a8018,3653,健策,3653.TW,https://sg.finance.yahoo.com/quote/3653.TW/analysis,1,empty,200,0,,2026-12-31T07:15:46Z
+52920270477,1,ce37af27454b7cbf3b93,3665,貿聯-KY,3665.TW,https://finance.yahoo.com/quote/3665.TW/analysis,1,empty,200,0,,2026-12-31T07:15:48Z
+52920270477,1,ba43934ccdd68285237f,3665,貿聯-KY,3665.TW,https://hk.finance.yahoo.com/quote/3665.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F3665.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:15:53Z
+52920270477,1,ba43934ccdd68285237f,3665,貿聯-KY,3665.TW,https://hk.finance.yahoo.com/quote/3665.TW/analysis,2,empty,200,0,,2026-12-31T07:15:53Z
+52920270477,1,9fc535440eb1ad95544e,3665,貿聯-KY,3665.TW,https://sg.finance.yahoo.com/quote/3665.TW/analysis,1,empty,200,0,,2026-12-31T07:15:55Z
+52920270477,1,bbaa5ef668d21af27af7,2344,華邦電,2344.TW,https://finance.yahoo.com/quote/2344.TW/analysis,1,empty,200,0,,2026-12-31T07:15:56Z
+52920270477,1,f4f60291bfdc5962bb03,2344,華邦電,2344.TW,https://hk.finance.yahoo.com/quote/2344.TW/analysis,1,empty,200,0,,2026-12-31T07:15:58Z
+52920270477,1,7d110359ec6164d0c0c5,2344,華邦電,2344.TW,https://sg.finance.yahoo.com/quote/2344.TW/analysis,1,empty,200,0,,2026-12-31T07:15:59Z
+52920270477,1,1835c0205ede11ee1c98,2337,旺宏,2337.TW,https://finance.yahoo.com/quote/2337.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F2337.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:16:04Z
+52920270477,1,1835c0205ede11ee1c98,2337,旺宏,2337.TW,https://finance.yahoo.com/quote/2337.TW/analysis,2,empty,200,0,,2026-12-31T07:16:05Z
+52920270477,1,15de01f937efc7203c76,2337,旺宏,2337.TW,https://hk.finance.yahoo.com/quote/2337.TW/analysis,1,empty,200,0,,2026-12-31T07:16:06Z
+52920270477,1,a25cdde556b7aa1f27dc,2337,旺宏,2337.TW,https://sg.finance.yahoo.com/quote/2337.TW/analysis,1,success,200,4,,2026-12-31T07:16:08Z
+52920270477,1,bfbacf60d42638f3654f,3443,創意,3443.TW,https://finance.yahoo.com/quote/3443.TW/analysis,1,empty,200,0,,2026-12-31T07:16:10Z
+52920270477,1,0e4b8b43b1b0a0bbeba2,3443,創意,3443.TW,https://hk.finance.yahoo.com/quote/3443.TW/analysis,1,empty,200,0,,2026-12-31T07:16:11Z
+52920270477,1,3561a33891a7a4aa3206,3443,創意,3443.TW,https://sg.finance.yahoo.com/quote/3443.TW/analysis,1,empty,200,0,,2026-12-31T07:16:13Z
+52920270477,1,bd1916acfe5986ea1ee9,0050,元大台灣50,0050.TW,https://finance.yahoo.com/quote/0050.TW/analysis,1,empty,200,0,,2026-12-31T07:16:15Z
+52920270477,1,c28ea40c40a7b88b1892,0050,元大台灣50,0050.TW,https://hk.finance.yahoo.com/quote/0050.TW/analysis,1,http_error,429,,"WaybackRequestError: HTTP 429 while loading https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F0050.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length",2026-12-31T07:16:20Z
+52920270477,1,c28ea40c40a7b88b1892,0050,元大台灣50,0050.TW,https://hk.finance.yahoo.com/quote/0050.TW/analysis,2,empty,200,0,,2026-12-31T07:16:21Z
+52920270477,1,52cf79be3c6899cb4dc4,0050,元大台灣50,0050.TW,https://sg.finance.yahoo.com/quote/0050.TW/analysis,1,empty,200,0,,2026-12-31T07:16:22Z
+52920270477,1,857194743c05532ff372,0052,富邦科技,0052.TW,https://finance.yahoo.com/quote/0052.TW/analysis,1,empty,200,0,,2026-12-31T07:16:24Z
+52920270477,1,ba6173b87ee6009d04aa,0052,富邦科技,0052.TW,https://hk.finance.yahoo.com/quote/0052.TW/analysis,1,empty,200,0,,2026-12-31T07:16:26Z
+52920270477,1,0697e0a549b18a83e21e,0052,富邦科技,0052.TW,https://sg.finance.yahoo.com/quote/0052.TW/analysis,1,network_or_parse_error,,,"WaybackRequestError: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to ""https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsg.finance.yahoo.com%2Fquote%2F0052.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length"", waiting until ""domcontentloaded""
+",2026-12-31T07:18:53Z
+52920270477,1,0697e0a549b18a83e21e,0052,富邦科技,0052.TW,https://sg.finance.yahoo.com/quote/0052.TW/analysis,2,network_or_parse_error,,,"WaybackRequestError: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to ""https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsg.finance.yahoo.com%2Fquote%2F0052.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length"", waiting until ""domcontentloaded""
+",2026-12-31T07:18:53Z
+52920270477,1,0697e0a549b18a83e21e,0052,富邦科技,0052.TW,https://sg.finance.yahoo.com/quote/0052.TW/analysis,3,network_or_parse_error,,0,"WaybackRequestError: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to ""https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fsg.finance.yahoo.com%2Fquote%2F0052.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length"", waiting until ""domcontentloaded""
+",2026-12-31T07:18:53Z
+52920270477,1,b30ec5a2d228083a62f6,2851,中再保,2851.TW,https://finance.yahoo.com/quote/2851.TW/analysis,1,network_or_parse_error,,,"WaybackRequestError: Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F2851.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length
+Call log:
+  - navigating to ""https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F2851.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length"", waiting until ""domcontentloaded""
+",2026-12-31T07:19:42Z
+52920270477,1,b30ec5a2d228083a62f6,2851,中再保,2851.TW,https://finance.yahoo.com/quote/2851.TW/analysis,2,network_or_parse_error,,,"WaybackRequestError: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F2851.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length
+Call log:
+  - navigating to ""https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F2851.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length"", waiting until ""domcontentloaded""
+",2026-12-31T07:19:42Z
+52920270477,1,b30ec5a2d228083a62f6,2851,中再保,2851.TW,https://finance.yahoo.com/quote/2851.TW/analysis,3,network_or_parse_error,,0,"WaybackRequestError: Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F2851.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length
+Call log:
+  - navigating to ""https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F2851.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length"", waiting until ""domcontentloaded""
+",2026-12-31T07:19:42Z
+52920270477,1,3adf47de33341a38e58c,2851,中再保,2851.TW,https://hk.finance.yahoo.com/quote/2851.TW/analysis,1,network_or_parse_error,,,"WaybackRequestError: Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F2851.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length
+Call log:
+  - navigating to ""https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F2851.TW%2Fanalysis&output=json&fl=timestamp,original,mimetype,statuscode,digest,length"", waiting until ""domcontentloaded""
+",2026-12-31T07:20:28Z
+52920270477,1,3adf47de33341a38e58c,2851,中再保,2851.TW,https://hk.finance.yahoo.com/quote/2851.TW/analysis,2,empty,200,0,,2026-12-31T07:20:28Z
+52920270477,1,87b0506635a20c9351a1,2851,中再保,2851.TW,https://sg.finance.yahoo.com/quote/2851.TW/analysis,1,empty,200,0,,2026-12-31T07:20:30Z
+52920270477,1,3bdeace6080eaf8a0370,6166,凌華,6166.TW,https://finance.yahoo.com/quote/6166.TW/analysis,1,empty,200,0,,2026-12-31T07:20:32Z
+52920270477,1,29eca92a469373f9b71b,6166,凌華,6166.TW,https://hk.finance.yahoo.com/quote/6166.TW/analysis,1,empty,200,0,,2026-12-31T07:20:33Z
+52920270477,1,ac6b3ed853e9922ddd03,6166,凌華,6166.TW,https://sg.finance.yahoo.com/quote/6166.TW/analysis,1,empty,200,0,,2026-12-31T07:20:35Z
+52920270477,1,9c82cbb38c3290710102,6579,研揚,6579.TW,https://finance.yahoo.com/quote/6579.TW/analysis,1,empty,200,0,,2026-12-31T07:20:36Z
+52920270477,1,431aac57ea3db8f21277,6579,研揚,6579.TW,https://hk.finance.yahoo.com/quote/6579.TW/analysis,1,empty,200,0,,2026-12-31T07:20:38Z
+52920270477,1,f997539b08db12adacbb,6579,研揚,6579.TW,https://sg.finance.yahoo.com/quote/6579.TW/analysis,1,empty,200,0,,2026-12-31T07:20:40Z
+52920270477,1,2c860c7bb44fbd54fc38,8234,新漢,8234.TW,https://finance.yahoo.com/quote/8234.TW/analysis,1,empty,200,0,,2026-12-31T07:20:41Z
+52920270477,1,c42859a9c244c7a4bd3a,8234,新漢,8234.TW,https://hk.finance.yahoo.com/quote/8234.TW/analysis,1,empty,200,0,,2026-12-31T07:20:43Z
+52920270477,1,e75ae6d6e047e65088ee,8234,新漢,8234.TW,https://sg.finance.yahoo.com/quote/8234.TW/analysis,1,empty,200,0,,2026-12-31T07:20:45Z
+52920270477,1,d3db63d580b972bb5aa6,3479,安勤,3479.TW,https://finance.yahoo.com/quote/3479.TW/analysis,1,empty,200,0,,2026-12-31T07:20:47Z
+52920270477,1,48ac490b4c23ee07665e,3479,安勤,3479.TW,https://hk.finance.yahoo.com/quote/3479.TW/analysis,1,empty,200,0,,2026-12-31T07:20:48Z
+52920270477,1,a3c7f5ddf5500da5fea8,3479,安勤,3479.TW,https://sg.finance.yahoo.com/quote/3479.TW/analysis,1,empty,200,0,,2026-12-31T07:20:50Z
+52920270477,1,ec4c929051ac2a82e3d4,8050,廣積,8050.TW,https://finance.yahoo.com/quote/8050.TW/analysis,1,empty,200,0,,2026-12-31T07:20:51Z
+52920270477,1,e4a0d3b497f1c906dbaf,8050,廣積,8050.TW,https://hk.finance.yahoo.com/quote/8050.TW/analysis,1,empty,200,0,,2026-12-31T07:20:53Z
+52920270477,1,6c4ba4f87ca6381dffcf,8050,廣積,8050.TW,https://sg.finance.yahoo.com/quote/8050.TW/analysis,1,empty,200,0,,2026-12-31T07:20:55Z
